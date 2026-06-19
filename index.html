@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Untukmu ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff9aa2,#fad0c4,#ffd1dc);
+overflow:hidden;
+}
+
+.slide{
+display:none;
+height:100vh;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.active{
+display:flex;
+}
+
+.card{
+background:white;
+width:350px;
+padding:25px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+text-align:center;
+animation:fade .8s;
+}
+
+img{
+width:170px;
+height:170px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid pink;
+margin-bottom:20px;
+box-shadow:0 0 20px pink;
+}
+
+h1{
+color:#ff3d6d;
+margin-bottom:15px;
+}
+
+p{
+line-height:1.8;
+color:#444;
+}
+
+button{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+border-radius:30px;
+background:#ff3d6d;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.heart{
+position:absolute;
+color:#ff4d6d;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100vh);
+opacity:1;
+}
+100%{
+transform:translateY(100vh);
+opacity:0;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="slide active">
+
+<div class="card">
+
+<a href="https://ibb.co.com/1g7Swsw"><img src="https://i.ibb.co.com/1g7Swsw/foto1.jpg" alt="foto1" border="0"></a>
+
+<h1>FOR RESTY FROM RIO🤍</h1>
+
+<p>
+
+kalo kamu lagi baca pesan ini mungkin kamu bakal tau rasanya di sukai seseorang yang diam-diam selalu rindu kamu di setiap malamnya
+
+</p>
+
+<button onclick="next()">Lanjut</button>
+
+</div>
+
+</div>
+
+<div class="slide">
+
+<div class="card">
+
+<a href="https://ibb.co.com/1g7Swsw"><img src="https://i.ibb.co.com/1g7Swsw/foto1.jpg" alt="foto1" border="0"></a> 
+
+<h1>🌸</h1>
+
+<p>
+
+Aku gak minta kamu buat ngebales perasaan ini kok.
+Serius.
+Aku cuma pengen...
+kalau suatu hari nanti kamu inget halaman ini,
+kamu tau...
+pernah ada seseorang yang sesayang itu sama kamu.
+
+</p>
+
+<button onclick="next()">Lanjut</button>
+
+</div>
+
+</div>
+
+<div class="slide">
+
+<div class="card">
+
+<a href="https://ibb.co.com/1g7Swsw"><img src="https://i.ibb.co.com/1g7Swsw/foto1.jpg" alt="foto1" border="0"></a> 
+
+<h1>✨</h1>
+
+<p>
+
+Mungkin aku bukan orang yang paling sempurna.
+
+Namun jika ada satu hal yang bisa kubanggakan,
+
+itu adalah...
+
+ketulusanku saat menyukaimu.
+
+</p>
+
+<button onclick="next()">Lanjut</button>
+
+</div>
+
+</div>
+
+<div class="slide">
+
+<div class="card">
+
+<a href="https://ibb.co.com/1g7Swsw"><img src="https://i.ibb.co.com/1g7Swsw/foto1.jpg" alt="foto1" border="0"></a> 
+
+
+<h1>💌</h1>
+
+<p>
+
+Jika suatu hari nanti
+
+kita dipertemukan dalam cerita yang sama,
+
+aku akan sangat bersyukur.
+
+Namun jika tidak,
+
+aku tetap berterima kasih.
+
+Karena pernah mengenal seseorang sebaik dirimu.
+
+</p>
+
+<button onclick="next()">Lanjut</button>
+
+</div>
+
+</div>
+
+<div class="slide">
+
+<div class="card">
+
+<a href="https://ibb.co.com/1g7Swsw"><img src="https://i.ibb.co.com/1g7Swsw/foto1.jpg" alt="foto1" border="0"></a> 
+
+<h1>❤️ Makasih ya udah baca pesan dari orang yang gabut ini😅 ❤️</h1>
+
+<p>
+
+Terima kasih sudah hadir.
+
+Terima kasih sudah menjadi alasan
+
+mengapa aku percaya
+
+bahwa perasaan yang tulus
+
+tidak pernah sia-sia.
+
+Semoga kamu selalu bahagia.
+
+meskipun kita tidak tahu bisa bertahan sampai kapan.
+
+❤️
+
+</p>
+
+<button onclick="location.reload()">Ulangi</button>
+
+</div>
+
+</div>
+
+<script>
+
+let slide=document.querySelectorAll(".slide");
+
+let i=0;
+
+function next(){
+
+slide[i].classList.remove("active");
+
+i++;
+
+if(i>=slide.length){
+
+i=slide.length-1;
+
+}
+
+slide[i].classList.add("active");
+
+}
+
+function love(){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="❤";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(15+Math.random()*30)+"px";
+
+h.style.animationDuration=(3+Math.random()*4)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+
+h.remove();
+
+},7000);
+
+}
+
+setInterval(love,250);
+
+</script>
+
+</body>
+</html>
